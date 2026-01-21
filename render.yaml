@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: studyspot-server
+    env: node
+    plan: free
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npm run start
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: JWT_SECRET
+        value: studyspot_secret
